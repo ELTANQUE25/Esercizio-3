@@ -9,7 +9,24 @@ body {
   min-height: 100vh;
 }
 
+.app-container{
+  background-color: #e5ddd5;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+
 .add-button{
   background-color: green;
   border-radius: 20px;
+  color: white;
+  width: 50%;
+  height: 30px;
+  border-style: none;
+}
+
+.add-button:hover
+  {
+  background-color: black;
+  cursor: pointer;
 }

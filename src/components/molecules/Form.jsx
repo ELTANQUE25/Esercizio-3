@@ -35,6 +35,15 @@ export default function Form() {
           placeholder="Inserisci il tuo nome"
         />
       </div>
+            <div>
+        <Label htmlFor="cognome">Cognome:</Label>
+        <Input
+          id="cognome"
+          value={formData.cognome}
+          onChange={handleChange}
+          placeholder="Inserisci il tuo cognome"
+        />
+      </div>
       <div>
         <Label htmlFor="email">Email:</Label>
         <Input
