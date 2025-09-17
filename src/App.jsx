@@ -1,11 +1,11 @@
-import "./App.css";
+import React from 'react';
+import Form from './components/molecules/Form';
 
-function App() {
+export default function App() {
   return (
-    <>
-
-    </>
-  )
+    <div className="app-container">
+      <h1>Esercizio form!</h1>
+      <Form />
+    </div>
+  );
 }
-
-export default App
